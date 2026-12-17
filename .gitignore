@@ -1,0 +1,14 @@
+# 编译产物
+*.exe
+*.o
+
+# 备份文件
+translator_old.cpp
+
+# 编辑器配置
+.vscode/
+*.code-workspace
+
+# 系统文件
+Thumbs.db
+desktop.ini
