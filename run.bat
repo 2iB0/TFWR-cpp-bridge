@@ -1,5 +1,5 @@
 @echo off
-cd /d E:\tool
+cd /d "%~dp0"
 echo Translating...
 translator.exe
 echo.
